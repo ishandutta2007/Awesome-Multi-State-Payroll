@@ -65,7 +65,7 @@ The **U.S. payroll services market** is estimated at **$45–55 billion ARR (202
 
 ## Open-Source GitHub Projects 🌟
 
-| Repository | Stars | Language | Description |
+| Repository | GitHub_Stars | Language | Description |
 |------------|-------|----------|-------------|
 | [frappe/hrms](https://github.com/frappe/hrms) | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | Python (Frappe/ERPNext) | Comprehensive open-source HR and payroll suite supporting configurable salary structures, regional income tax slabs, off-cycle runs, and ERPNext ledger sync. |
 | [horilla/horilla-hr](https://github.com/horilla/horilla-hr) | [![GitHub Repo stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social)](https://github.com/horilla/horilla-hr/stargazers) | Python (Django) | Free, self-hosted Django HRMS featuring automated salary processing, tax deductions, attendance integration, and payslip generation. |
@@ -77,7 +77,7 @@ The **U.S. payroll services market** is estimated at **$45–55 billion ARR (202
 
 ### Additional Strong Open-Source Options 🔧
 
-| Repository | Stars | Language | Description |
+| Repository | GitHub_Stars | Language | Description |
 |------------|-------|----------|-------------|
 | [timetrex/timetrex](https://github.com/timetrex/timetrex) | [![GitHub Repo stars](https://img.shields.io/github/stars/timetrex/timetrex?style=social)](https://github.com/timetrex/timetrex/stargazers) | PHP | Established open-source workforce management platform combining time and attendance tracking with multi-jurisdiction payroll processing. |
 | [openhrms/openhrms](https://github.com/openhrms/openhrms) | [![GitHub Repo stars](https://img.shields.io/github/stars/openhrms/openhrms?style=social)](https://github.com/openhrms/openhrms/stargazers) | Python (Odoo) | Modular open-source HRMS and batch payroll management suite built on Odoo with customizable salary rules, leave deductions, and timesheet integration. |
